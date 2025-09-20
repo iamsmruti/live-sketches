@@ -1,9 +1,6 @@
 # Change Log
 
-All notable changes to the "live-sketch" extension will be documented in this file.
-
-Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
-
-## [Unreleased]
-
+## 0.0.1
 - Initial release
+- Live preview for Processing (.pde) and p5.js sketches
+- Error feedback in panel
